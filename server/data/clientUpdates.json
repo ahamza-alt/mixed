@@ -1,0 +1,18 @@
+[
+  {
+    "id": "CU-1001-01",
+    "client": "Metro Signals Alliance",
+    "subject": "Smith St civil works commenced",
+    "status": "Sent",
+    "job_id": "J-1001",
+    "date": "2026-05-07"
+  },
+  {
+    "id": "CU-1002-01",
+    "client": "Greater West Projects",
+    "subject": "Brown Rd cable haul underway",
+    "status": "Draft",
+    "job_id": "J-1002",
+    "date": "2026-05-07"
+  }
+]

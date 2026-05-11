@@ -1,0 +1,16 @@
+[
+  {
+    "id": "REP-1001-01",
+    "title": "Supervisor daily summary - Smith St",
+    "type": "Supervisor",
+    "status": "Draft",
+    "job_id": "J-1001"
+  },
+  {
+    "id": "REP-1002-01",
+    "title": "Supervisor daily summary - Brown Rd",
+    "type": "Supervisor",
+    "status": "Draft",
+    "job_id": "J-1002"
+  }
+]

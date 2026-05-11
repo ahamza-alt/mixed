@@ -1,0 +1,41 @@
+[
+  {
+    "id": "C-CIV-A",
+    "name": "Civil Crew A",
+    "type": "Civil",
+    "period": "2026-05-04 to 2026-05-08",
+    "site": "Smith St Intersection Upgrade",
+    "members": [
+      "AZ",
+      "BM",
+      "DE"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "C-ELEC-B",
+    "name": "Electrical Crew B",
+    "type": "Electrical",
+    "period": "2026-05-04 to 2026-05-08",
+    "site": "Brown Rd Signal Upgrade",
+    "members": [
+      "AI",
+      "AK",
+      "CC"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "C-MIX-C",
+    "name": "Mixed Works Crew C",
+    "type": "Mixed",
+    "period": "2026-05-07 to 2026-05-08",
+    "site": "Victoria Rd Pit Renewal",
+    "members": [
+      "AZ",
+      "CC",
+      "DW"
+    ],
+    "status": "Standby"
+  }
+]

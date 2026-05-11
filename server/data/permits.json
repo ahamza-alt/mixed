@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PER-1001-01",
+    "job_id": "J-1001",
+    "permit": "Road opening permit",
+    "type": "Council",
+    "status": "Approved",
+    "date": "2026-05-03"
+  },
+  {
+    "id": "PER-1002-01",
+    "job_id": "J-1002",
+    "permit": "Electrical isolation permit",
+    "type": "Network",
+    "status": "Required",
+    "date": "2026-05-08"
+  },
+  {
+    "id": "PER-1003-01",
+    "job_id": "J-1003",
+    "permit": "Traffic management plan",
+    "type": "TMP",
+    "status": "Submitted",
+    "date": "2026-05-07"
+  }
+]

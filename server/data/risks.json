@@ -1,0 +1,16 @@
+[
+  {
+    "id": "RSK-1001-01",
+    "job_id": "J-1001",
+    "risk": "Service conflict at pit location",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": "RSK-1002-01",
+    "job_id": "J-1002",
+    "risk": "Cable haul delayed if isolation permit not returned",
+    "severity": "High",
+    "status": "Open"
+  }
+]

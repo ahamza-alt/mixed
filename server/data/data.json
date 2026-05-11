@@ -1,0 +1,89 @@
+{
+  "controls": {
+    "defaultLabourRate": 95,
+    "defaultMarginPct": 0.15,
+    "defaultContingencyPct": 0.05
+  },
+  "rateLibrary": [
+    {
+      "code": "CIV-SET-010",
+      "description": "Survey set-out and DBYD review",
+      "category": "Preliminaries",
+      "unit": "ea",
+      "labourHoursPerUnit": 3,
+      "materialPerUnit": 0,
+      "benchmarkDirectCostPerUnit": 285,
+      "notes": "Pre-start planning and service location."
+    },
+    {
+      "code": "CIV-EXC-020",
+      "description": "Open trench excavation to 900mm",
+      "category": "Civil",
+      "unit": "m",
+      "labourHoursPerUnit": 0.22,
+      "materialPerUnit": 18,
+      "benchmarkDirectCostPerUnit": 62,
+      "notes": "Includes spoil handling to stockpile."
+    },
+    {
+      "code": "CIV-CON-063",
+      "description": "Supply and install 63mm orange conduit",
+      "category": "Conduit",
+      "unit": "m",
+      "labourHoursPerUnit": 0.14,
+      "materialPerUnit": 32,
+      "benchmarkDirectCostPerUnit": 58,
+      "notes": "Traffic signal conduit."
+    },
+    {
+      "code": "CIV-CON-100",
+      "description": "Supply and install 100mm orange conduit",
+      "category": "Conduit",
+      "unit": "m",
+      "labourHoursPerUnit": 0.16,
+      "materialPerUnit": 46,
+      "benchmarkDirectCostPerUnit": 78,
+      "notes": "Road crossing conduit."
+    },
+    {
+      "code": "CIV-PIT-600",
+      "description": "Install 600 x 600 concrete pit",
+      "category": "Pits",
+      "unit": "ea",
+      "labourHoursPerUnit": 4,
+      "materialPerUnit": 640,
+      "benchmarkDirectCostPerUnit": 1080,
+      "notes": "Includes bedding and reinstatement."
+    },
+    {
+      "code": "ELE-CAB-035",
+      "description": "Haul and tag ELV signal cable",
+      "category": "Electrical",
+      "unit": "m",
+      "labourHoursPerUnit": 0.12,
+      "materialPerUnit": 12,
+      "benchmarkDirectCostPerUnit": 36,
+      "notes": "Cable pull and labelling."
+    },
+    {
+      "code": "RDW-BFL-010",
+      "description": "Backfill, compact and make safe",
+      "category": "Roadworks",
+      "unit": "m",
+      "labourHoursPerUnit": 0.18,
+      "materialPerUnit": 22,
+      "benchmarkDirectCostPerUnit": 56,
+      "notes": "Includes compaction records."
+    },
+    {
+      "code": "RDW-ASP-020",
+      "description": "Temporary asphalt reinstatement",
+      "category": "Roadworks",
+      "unit": "m2",
+      "labourHoursPerUnit": 0.25,
+      "materialPerUnit": 48,
+      "benchmarkDirectCostPerUnit": 90,
+      "notes": "Temporary seal before final works."
+    }
+  ]
+}

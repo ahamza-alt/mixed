@@ -1,0 +1,31 @@
+[
+  {
+    "id": "CLM-1001-01",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "site": "Smith St Intersection Upgrade",
+    "description": "May progress claim - completed set-out and excavation",
+    "value": 3466.8,
+    "status": "Draft",
+    "date": "2026-05-07",
+    "items": [
+      "T-1001-01",
+      "T-1001-02"
+    ]
+  },
+  {
+    "id": "CLM-1002-01",
+    "job_id": "J-1002",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "description": "May progress claim - completed trench and conduit works",
+    "value": 5914.8,
+    "status": "Ready for review",
+    "date": "2026-05-07",
+    "items": [
+      "T-1002-01",
+      "T-1002-02",
+      "T-1002-03"
+    ]
+  }
+]

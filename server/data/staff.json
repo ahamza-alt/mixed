@@ -1,0 +1,213 @@
+[
+  {
+    "id": "S-AZ",
+    "full_name": "Abdulhalim Zakaria",
+    "short_name": "AZ",
+    "role": "Civil Crew",
+    "trade": "Civil",
+    "status": "Active",
+    "email": "abdulhalim.zakaria@amteksol.com.au",
+    "training": [
+      "Site induction",
+      "AMTEK safety induction"
+    ],
+    "tickets": [
+      {
+        "name": "White Card",
+        "expiry": "2027-05-31",
+        "photo": ""
+      }
+    ],
+    "notes": "Imported demo staff record."
+  },
+  {
+    "id": "S-BM",
+    "full_name": "Brad Maxwell",
+    "short_name": "BM",
+    "role": "Civil Crew",
+    "trade": "Civil",
+    "status": "Active",
+    "email": "brad.maxwell@amteksol.com.au",
+    "training": [
+      "Site induction"
+    ],
+    "tickets": [
+      {
+        "name": "Excavator VOC",
+        "expiry": "2026-08-20",
+        "photo": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "S-DE",
+    "full_name": "Daniel Ellul",
+    "short_name": "DE",
+    "role": "Civil Crew",
+    "trade": "Civil",
+    "status": "Active",
+    "email": "daniel.ellul@amteksol.com.au",
+    "training": [
+      "AMTEK safety induction"
+    ],
+    "tickets": [
+      {
+        "name": "Dogging Ticket",
+        "expiry": "2026-06-28",
+        "photo": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "S-AI",
+    "full_name": "Andrija Ivanovic",
+    "short_name": "AI",
+    "role": "Electrical Crew",
+    "trade": "Electrical",
+    "status": "Active",
+    "email": "andrija.ivanovic@amteksol.com.au",
+    "training": [
+      "Electrical isolation"
+    ],
+    "tickets": [
+      {
+        "name": "EWP",
+        "expiry": "2026-09-12",
+        "photo": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "S-AK",
+    "full_name": "Anthony Kelly",
+    "short_name": "AK",
+    "role": "Electrical Crew",
+    "trade": "Electrical",
+    "status": "Active",
+    "email": "anthony.kelly@amteksol.com.au",
+    "training": [
+      "Electrical isolation"
+    ],
+    "tickets": [
+      {
+        "name": "Electrical Licence",
+        "expiry": "2027-02-10",
+        "photo": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "S-CC",
+    "full_name": "Cameron Casson",
+    "short_name": "CC",
+    "role": "Electrical Crew",
+    "trade": "Electrical",
+    "status": "Active",
+    "email": "cameron.casson@amteksol.com.au",
+    "training": [
+      "Network induction"
+    ],
+    "tickets": [
+      {
+        "name": "First Aid",
+        "expiry": "2026-07-15",
+        "photo": ""
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "S-CL",
+    "full_name": "Connor Larkin",
+    "short_name": "CL",
+    "role": "Projects",
+    "trade": "Projects",
+    "status": "Active",
+    "email": "connor.larkin@amteksol.com.au",
+    "training": [
+      "Project systems"
+    ],
+    "tickets": [],
+    "notes": "Project coordinator."
+  },
+  {
+    "id": "S-DK",
+    "full_name": "Daniel Kelly",
+    "short_name": "DK",
+    "role": "Site Supervisor",
+    "trade": "Management",
+    "status": "Active",
+    "email": "daniel.kelly@amteksol.com.au",
+    "training": [
+      "Supervisor induction"
+    ],
+    "tickets": [
+      {
+        "name": "Traffic Management",
+        "expiry": "2026-11-02",
+        "photo": ""
+      }
+    ],
+    "notes": "Site supervisor."
+  },
+  {
+    "id": "S-DW",
+    "full_name": "Darcy Whelan",
+    "short_name": "DW",
+    "role": "Site Supervisor",
+    "trade": "Management",
+    "status": "Active",
+    "email": "darcy.whelan@amteksol.com.au",
+    "training": [
+      "Supervisor induction"
+    ],
+    "tickets": [],
+    "notes": "Site supervisor."
+  },
+  {
+    "id": "S-EL",
+    "full_name": "Ethan Lee",
+    "short_name": "EL",
+    "role": "Civil Crew",
+    "trade": "Civil",
+    "status": "Leave",
+    "email": "ethan.lee@amteksol.com.au",
+    "training": [
+      "Site induction"
+    ],
+    "tickets": [],
+    "notes": "On approved leave this week."
+  },
+  {
+    "id": "S-AA",
+    "full_name": "Accounts Amtek",
+    "short_name": "AA",
+    "role": "Project Manager",
+    "trade": "Projects",
+    "status": "Active",
+    "email": "accounts@amteksol.com.au",
+    "training": [
+      "Project systems"
+    ],
+    "tickets": [],
+    "notes": "Demo project manager."
+  },
+  {
+    "id": "S-AH",
+    "full_name": "Ahmed Hamza",
+    "short_name": "AH",
+    "role": "Administrator",
+    "trade": "Administrator",
+    "status": "Active",
+    "email": "ahamza@amteksol.com.au",
+    "training": [
+      "Administrator"
+    ],
+    "tickets": [],
+    "notes": "Current demo user."
+  }
+]

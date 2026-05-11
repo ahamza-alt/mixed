@@ -1,0 +1,106 @@
+[
+  {
+    "id": "T-1001-01",
+    "job_id": "J-1001",
+    "phase": "Pre Install",
+    "name": "Survey set-out and DBYD review",
+    "status": "Complete",
+    "source": "quote"
+  },
+  {
+    "id": "T-1001-02",
+    "job_id": "J-1001",
+    "phase": "Civil Works",
+    "name": "Open trench excavation to 900mm",
+    "status": "In Progress",
+    "source": "quote"
+  },
+  {
+    "id": "T-1001-03",
+    "job_id": "J-1001",
+    "phase": "Civil Works",
+    "name": "Supply and install 100mm orange conduit",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1001-04",
+    "job_id": "J-1001",
+    "phase": "Civil Works",
+    "name": "Install 600 x 600 concrete pit",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1001-05",
+    "job_id": "J-1001",
+    "phase": "Roadworks",
+    "name": "Backfill, compact and make safe",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1002-01",
+    "job_id": "J-1002",
+    "phase": "Pre Install",
+    "name": "Survey set-out and DBYD review",
+    "status": "Complete",
+    "source": "quote"
+  },
+  {
+    "id": "T-1002-02",
+    "job_id": "J-1002",
+    "phase": "Civil Works",
+    "name": "Open trench excavation to 900mm",
+    "status": "Complete",
+    "source": "quote"
+  },
+  {
+    "id": "T-1002-03",
+    "job_id": "J-1002",
+    "phase": "Civil Works",
+    "name": "Supply and install 63mm orange conduit",
+    "status": "In Progress",
+    "source": "quote"
+  },
+  {
+    "id": "T-1002-04",
+    "job_id": "J-1002",
+    "phase": "Electrical / Cable",
+    "name": "Haul and tag ELV signal cable",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1002-05",
+    "job_id": "J-1002",
+    "phase": "Roadworks",
+    "name": "Temporary asphalt reinstatement",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1003-01",
+    "job_id": "J-1003",
+    "phase": "Pre Install",
+    "name": "Survey set-out and DBYD review",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1003-02",
+    "job_id": "J-1003",
+    "phase": "Pre Install",
+    "name": "Install 600 x 600 concrete pit",
+    "status": "Planned",
+    "source": "quote"
+  },
+  {
+    "id": "T-1003-03",
+    "job_id": "J-1003",
+    "phase": "Electrical / Cable",
+    "name": "Haul and tag ELV signal cable",
+    "status": "Planned",
+    "source": "quote"
+  }
+]

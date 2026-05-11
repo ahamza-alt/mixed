@@ -1,0 +1,32 @@
+[
+  {
+    "id": "PO-1001-01",
+    "supplier": "Reece Civil",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "description": "Conduit and pit materials from Smith St BOQ.",
+    "value": 7257.6,
+    "status": "Raised",
+    "date": "2026-05-05"
+  },
+  {
+    "id": "PO-1002-01",
+    "supplier": "CNW Electrical",
+    "job_id": "J-1002",
+    "job_number": "J-1002",
+    "description": "Cable and consumables from Brown Rd BOQ.",
+    "value": 2246.4,
+    "status": "Awaiting Delivery",
+    "date": "2026-05-06"
+  },
+  {
+    "id": "PO-1003-01",
+    "supplier": "Boral Asphalt",
+    "job_id": "J-1003",
+    "job_number": "J-1003",
+    "description": "Temporary reinstatement allowance.",
+    "value": 1209.6,
+    "status": "Draft",
+    "date": "2026-05-07"
+  }
+]

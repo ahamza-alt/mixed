@@ -1,0 +1,404 @@
+[
+  {
+    "id": "A-PL010",
+    "asset_code": "PL010",
+    "display_name": "Yanmar ViO20 Mini Excavator",
+    "asset_type": "Plant",
+    "status": "Allocated",
+    "location": "Smith St Intersection Upgrade",
+    "image": "/equipment/pl010.jpg",
+    "registration": "PL010",
+    "service": "Pre-start current. 250hr service due 2026-06-10.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/pl010.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-07",
+          "status": "Current",
+          "notes": "Completed at depot."
+        }
+      ],
+      "services": [
+        {
+          "title": "250hr service",
+          "date": "2026-06-10",
+          "status": "Scheduled",
+          "notes": "Monitor hours."
+        }
+      ],
+      "rego": [
+        {
+          "title": "PL010",
+          "date": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-PL011",
+    "asset_code": "PL011",
+    "display_name": "Kubota U25-3 Excavator",
+    "asset_type": "Plant",
+    "status": "Allocated",
+    "location": "Brown Rd Signal Upgrade",
+    "image": "/equipment/pl011.jpg",
+    "registration": "PL011",
+    "service": "Pre-start current.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/pl011.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-07",
+          "status": "Current",
+          "notes": ""
+        }
+      ],
+      "services": [],
+      "rego": [
+        {
+          "title": "PL011",
+          "date": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-PL016",
+    "asset_code": "PL016",
+    "display_name": "Yanmar ViO80 Excavator",
+    "asset_type": "Plant",
+    "status": "Available",
+    "location": "Depot",
+    "image": "/equipment/pl016.jpg",
+    "registration": "PL016",
+    "service": "Pre-start current.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/pl016.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-07",
+          "status": "Current",
+          "notes": ""
+        }
+      ],
+      "services": [],
+      "rego": [
+        {
+          "title": "PL016",
+          "date": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-PL017",
+    "asset_code": "PL017",
+    "display_name": "Komatsu SK714 Skidsteer",
+    "asset_type": "Plant",
+    "status": "Out of Service",
+    "location": "Workshop",
+    "image": "/equipment/pl017.jpg",
+    "registration": "PL017",
+    "service": "Hydraulic leak under repair.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/pl017.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [],
+      "services": [
+        {
+          "title": "Hydraulic repair",
+          "date": "2026-05-07",
+          "status": "In Service",
+          "notes": "Workshop replacing hose and checking fluid loss."
+        }
+      ],
+      "rego": [
+        {
+          "title": "PL017",
+          "date": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": [
+        {
+          "title": "Hydraulic oil leak",
+          "date": "2026-05-07",
+          "status": "Open",
+          "severity": "Critical",
+          "notes": "Unavailable until workshop clears defect."
+        }
+      ]
+    }
+  },
+  {
+    "id": "A-HCV011",
+    "asset_code": "HCV011",
+    "display_name": "Isuzu NPR275 Tipper",
+    "asset_type": "Heavy Commercial Vehicle",
+    "status": "Allocated",
+    "location": "Smith St Intersection Upgrade",
+    "image": "/equipment/hcv011.jpg",
+    "registration": "1HV4VB",
+    "service": "Pre-start current.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/hcv011.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-07",
+          "status": "Current",
+          "notes": ""
+        }
+      ],
+      "services": [],
+      "rego": [
+        {
+          "title": "1HV4VB",
+          "date": "2026-12-20",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-HCV012",
+    "asset_code": "HCV012",
+    "display_name": "Isuzu FRR500 Crane/Tipper",
+    "asset_type": "Heavy Commercial Vehicle",
+    "status": "Maintenance",
+    "location": "Workshop",
+    "image": "/equipment/hcv012.jpg",
+    "registration": "SCV079",
+    "service": "Crane annual inspection booked.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/hcv012.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [],
+      "services": [
+        {
+          "title": "Crane annual inspection",
+          "date": "2026-05-07",
+          "status": "Maintenance",
+          "notes": "Unavailable for scheduling until inspection signed off."
+        }
+      ],
+      "rego": [
+        {
+          "title": "SCV079",
+          "date": "2026-10-12",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-HCV013",
+    "asset_code": "HCV013",
+    "display_name": "Hino GHJ1 Tipper",
+    "asset_type": "Heavy Commercial Vehicle",
+    "status": "Available",
+    "location": "Depot",
+    "image": "/equipment/hcv013.jpg",
+    "registration": "XV02XA",
+    "service": "Pre-start current.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/hcv013.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [],
+      "services": [],
+      "rego": [
+        {
+          "title": "XV02XA",
+          "date": "2027-01-16",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-LCV030",
+    "asset_code": "LCV030",
+    "display_name": "Mitsubishi Fuso615 - Tipper",
+    "asset_type": "Light Commercial Vehicle",
+    "status": "Allocated",
+    "location": "Victoria Rd Pit Renewal",
+    "image": "/equipment/lcv030.jpg",
+    "registration": "1RF5PL",
+    "service": "Pre-start current.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/lcv030.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [],
+      "services": [],
+      "rego": [
+        {
+          "title": "1RF5PL",
+          "date": "2026-09-30",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-PL020",
+    "asset_code": "PL020",
+    "display_name": "JLG Scissor Lift",
+    "asset_type": "Plant",
+    "status": "Available",
+    "location": "Depot",
+    "image": "/equipment/pl020.jpg",
+    "registration": "PL020",
+    "service": "Pre-start current.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/pl020.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [],
+      "services": [],
+      "rego": [
+        {
+          "title": "PL020",
+          "date": "",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A-LCV013",
+    "asset_code": "LCV013",
+    "display_name": "Toyota Hiace - Van",
+    "asset_type": "Light Commercial Vehicle",
+    "status": "Out of Service",
+    "location": "Workshop",
+    "image": "/equipment/lcv013.jpg",
+    "registration": "1IG5CT",
+    "service": "Windscreen replacement pending.",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-07",
+          "url": "/equipment/lcv013.jpg",
+          "notes": ""
+        }
+      ],
+      "audits": [],
+      "services": [
+        {
+          "title": "Windscreen replacement",
+          "date": "2026-05-07",
+          "status": "Repair",
+          "notes": "Booked with supplier."
+        }
+      ],
+      "rego": [
+        {
+          "title": "1IG5CT",
+          "date": "2026-08-22",
+          "status": "Active",
+          "notes": ""
+        }
+      ],
+      "documents": [],
+      "defects": [
+        {
+          "title": "Cracked windscreen",
+          "date": "2026-05-06",
+          "status": "Open",
+          "severity": "Medium",
+          "notes": "Not to be allocated until replaced."
+        }
+      ]
+    }
+  }
+]

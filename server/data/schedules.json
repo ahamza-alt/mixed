@@ -1,0 +1,275 @@
+[
+  {
+    "id": "SCH-1001-MON",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "site": "Smith St Intersection Upgrade",
+    "client": "Metro Signals Alliance",
+    "task": "Survey set-out and DBYD review",
+    "activity_source": "T-1001-01",
+    "date": "2026-05-04",
+    "day": "Mon",
+    "status": "Completed",
+    "staff": [
+      "AZ",
+      "BM"
+    ],
+    "assets": [
+      "PL010"
+    ],
+    "crew_id": "C-CIV-A",
+    "crew_name": "Civil Crew A",
+    "pm": "AA",
+    "ss": "DK",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1001-TUE",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "site": "Smith St Intersection Upgrade",
+    "client": "Metro Signals Alliance",
+    "task": "Open trench excavation to 900mm",
+    "activity_source": "T-1001-02",
+    "date": "2026-05-05",
+    "day": "Tue",
+    "status": "Completed",
+    "staff": [
+      "AZ",
+      "BM",
+      "DE"
+    ],
+    "assets": [
+      "PL010",
+      "HCV011"
+    ],
+    "crew_id": "C-CIV-A",
+    "crew_name": "Civil Crew A",
+    "pm": "AA",
+    "ss": "DK",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1001-WED",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "site": "Smith St Intersection Upgrade",
+    "client": "Metro Signals Alliance",
+    "task": "Supply and install 100mm orange conduit",
+    "activity_source": "T-1001-03",
+    "date": "2026-05-06",
+    "day": "Wed",
+    "status": "In Progress",
+    "staff": [
+      "AZ",
+      "DE"
+    ],
+    "assets": [
+      "PL010",
+      "HCV011"
+    ],
+    "crew_id": "C-CIV-A",
+    "crew_name": "Civil Crew A",
+    "pm": "AA",
+    "ss": "DK",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1001-THU",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "site": "Smith St Intersection Upgrade",
+    "client": "Metro Signals Alliance",
+    "task": "Install 600 x 600 concrete pit",
+    "activity_source": "T-1001-04",
+    "date": "2026-05-07",
+    "day": "Thu",
+    "status": "Confirmed",
+    "staff": [
+      "AZ",
+      "BM",
+      "DE"
+    ],
+    "assets": [
+      "PL010",
+      "HCV011"
+    ],
+    "crew_id": "C-CIV-A",
+    "crew_name": "Civil Crew A",
+    "pm": "AA",
+    "ss": "DK",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1001-FRI",
+    "job_id": "J-1001",
+    "job_number": "J-1001",
+    "site": "Smith St Intersection Upgrade",
+    "client": "Metro Signals Alliance",
+    "task": "Backfill, compact and make safe",
+    "activity_source": "T-1001-05",
+    "date": "2026-05-08",
+    "day": "Fri",
+    "status": "Planned",
+    "staff": [
+      "AZ",
+      "BM"
+    ],
+    "assets": [
+      "HCV013"
+    ],
+    "crew_id": "C-CIV-A",
+    "crew_name": "Civil Crew A",
+    "pm": "AA",
+    "ss": "DK",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1002-MON",
+    "job_id": "J-1002",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "Greater West Projects",
+    "task": "Survey set-out and DBYD review",
+    "activity_source": "T-1002-01",
+    "date": "2026-05-04",
+    "day": "Mon",
+    "status": "Completed",
+    "staff": [
+      "AI",
+      "AK"
+    ],
+    "assets": [
+      "PL011"
+    ],
+    "crew_id": "C-ELEC-B",
+    "crew_name": "Electrical Crew B",
+    "pm": "AH",
+    "ss": "DW",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1002-TUE",
+    "job_id": "J-1002",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "Greater West Projects",
+    "task": "Open trench excavation to 900mm",
+    "activity_source": "T-1002-02",
+    "date": "2026-05-05",
+    "day": "Tue",
+    "status": "Completed",
+    "staff": [
+      "AI",
+      "AK",
+      "CC"
+    ],
+    "assets": [
+      "PL011"
+    ],
+    "crew_id": "C-ELEC-B",
+    "crew_name": "Electrical Crew B",
+    "pm": "AH",
+    "ss": "DW",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1002-WED",
+    "job_id": "J-1002",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "Greater West Projects",
+    "task": "Supply and install 63mm orange conduit",
+    "activity_source": "T-1002-03",
+    "date": "2026-05-06",
+    "day": "Wed",
+    "status": "In Progress",
+    "staff": [
+      "AI",
+      "AK",
+      "CC"
+    ],
+    "assets": [
+      "PL011"
+    ],
+    "crew_id": "C-ELEC-B",
+    "crew_name": "Electrical Crew B",
+    "pm": "AH",
+    "ss": "DW",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1002-THU",
+    "job_id": "J-1002",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "Greater West Projects",
+    "task": "Haul and tag ELV signal cable",
+    "activity_source": "T-1002-04",
+    "date": "2026-05-07",
+    "day": "Thu",
+    "status": "Confirmed",
+    "staff": [
+      "AI",
+      "AK",
+      "CC"
+    ],
+    "assets": [
+      "PL011"
+    ],
+    "crew_id": "C-ELEC-B",
+    "crew_name": "Electrical Crew B",
+    "pm": "AH",
+    "ss": "DW",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1003-THU",
+    "job_id": "J-1003",
+    "job_number": "J-1003",
+    "site": "Victoria Rd Pit Renewal",
+    "client": "VicRoads Electrical",
+    "task": "Install 600 x 600 concrete pit",
+    "activity_source": "T-1003-02",
+    "date": "2026-05-07",
+    "day": "Thu",
+    "status": "Planned",
+    "staff": [
+      "AZ",
+      "CC",
+      "DW"
+    ],
+    "assets": [
+      "LCV030"
+    ],
+    "crew_id": "C-MIX-C",
+    "crew_name": "Mixed Works Crew C",
+    "pm": "AA",
+    "ss": "DW",
+    "hours": 8
+  },
+  {
+    "id": "SCH-1003-FRI",
+    "job_id": "J-1003",
+    "job_number": "J-1003",
+    "site": "Victoria Rd Pit Renewal",
+    "client": "VicRoads Electrical",
+    "task": "Haul and tag ELV signal cable",
+    "activity_source": "T-1003-03",
+    "date": "2026-05-08",
+    "day": "Fri",
+    "status": "Planned",
+    "staff": [
+      "AI",
+      "CC"
+    ],
+    "assets": [
+      "PL020"
+    ],
+    "crew_id": "C-MIX-C",
+    "crew_name": "Mixed Works Crew C",
+    "pm": "AA",
+    "ss": "DW",
+    "hours": 8
+  }
+]

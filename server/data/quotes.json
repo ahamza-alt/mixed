@@ -1,0 +1,225 @@
+[
+  {
+    "id": "Q-2601",
+    "quote_number": "Q-2601",
+    "client": "Metro Signals Alliance",
+    "site": "Smith St Intersection Upgrade",
+    "status": "Awarded",
+    "scope": "Civil conduits, pits and temporary reinstatement for traffic signal upgrade.",
+    "items": [
+      {
+        "code": "CIV-SET-010",
+        "description": "CIV-SET-010 - Survey set-out and DBYD review",
+        "qty": 1,
+        "unit": "ea",
+        "rate": 342,
+        "total": 342
+      },
+      {
+        "code": "CIV-EXC-020",
+        "description": "CIV-EXC-020 - Open trench excavation to 900mm",
+        "qty": 42,
+        "unit": "m",
+        "rate": 74.4,
+        "total": 3124.8
+      },
+      {
+        "code": "CIV-CON-100",
+        "description": "CIV-CON-100 - Supply and install 100mm orange conduit",
+        "qty": 36,
+        "unit": "m",
+        "rate": 93.6,
+        "total": 3369.6
+      },
+      {
+        "code": "CIV-PIT-600",
+        "description": "CIV-PIT-600 - Install 600 x 600 concrete pit",
+        "qty": 3,
+        "unit": "ea",
+        "rate": 1296,
+        "total": 3888
+      },
+      {
+        "code": "RDW-BFL-010",
+        "description": "RDW-BFL-010 - Backfill, compact and make safe",
+        "qty": 42,
+        "unit": "m",
+        "rate": 67.2,
+        "total": 2822.4
+      }
+    ],
+    "total": 13546.8,
+    "converted_job_id": "J-1001",
+    "updated_at": "2026-05-07T09:30:00.000Z"
+  },
+  {
+    "id": "Q-2602",
+    "quote_number": "Q-2602",
+    "client": "Greater West Projects",
+    "site": "Brown Rd Signal Upgrade",
+    "status": "Awarded",
+    "scope": "Conduit run, cable haul and asphalt make safe works.",
+    "items": [
+      {
+        "code": "CIV-SET-010",
+        "description": "CIV-SET-010 - Survey set-out and DBYD review",
+        "qty": 1,
+        "unit": "ea",
+        "rate": 342,
+        "total": 342
+      },
+      {
+        "code": "CIV-EXC-020",
+        "description": "CIV-EXC-020 - Open trench excavation to 900mm",
+        "qty": 30,
+        "unit": "m",
+        "rate": 74.4,
+        "total": 2232
+      },
+      {
+        "code": "CIV-CON-063",
+        "description": "CIV-CON-063 - Supply and install 63mm orange conduit",
+        "qty": 48,
+        "unit": "m",
+        "rate": 69.6,
+        "total": 3340.8
+      },
+      {
+        "code": "ELE-CAB-035",
+        "description": "ELE-CAB-035 - Haul and tag ELV signal cable",
+        "qty": 52,
+        "unit": "m",
+        "rate": 43.2,
+        "total": 2246.4
+      },
+      {
+        "code": "RDW-ASP-020",
+        "description": "RDW-ASP-020 - Temporary asphalt reinstatement",
+        "qty": 14,
+        "unit": "m2",
+        "rate": 108,
+        "total": 1512
+      }
+    ],
+    "total": 9673.2,
+    "converted_job_id": "J-1002",
+    "updated_at": "2026-05-07T09:30:00.000Z"
+  },
+  {
+    "id": "Q-2603",
+    "quote_number": "Q-2603",
+    "client": "VicRoads Electrical",
+    "site": "Victoria Rd Pit Renewal",
+    "status": "Awarded",
+    "scope": "Pit replacement, cable pull and backfill package.",
+    "items": [
+      {
+        "code": "CIV-SET-010",
+        "description": "CIV-SET-010 - Survey set-out and DBYD review",
+        "qty": 1,
+        "unit": "ea",
+        "rate": 342,
+        "total": 342
+      },
+      {
+        "code": "CIV-PIT-600",
+        "description": "CIV-PIT-600 - Install 600 x 600 concrete pit",
+        "qty": 2,
+        "unit": "ea",
+        "rate": 1296,
+        "total": 2592
+      },
+      {
+        "code": "ELE-CAB-035",
+        "description": "ELE-CAB-035 - Haul and tag ELV signal cable",
+        "qty": 65,
+        "unit": "m",
+        "rate": 43.2,
+        "total": 2808
+      },
+      {
+        "code": "RDW-BFL-010",
+        "description": "RDW-BFL-010 - Backfill, compact and make safe",
+        "qty": 18,
+        "unit": "m",
+        "rate": 67.2,
+        "total": 1209.6
+      }
+    ],
+    "total": 6951.6,
+    "converted_job_id": "J-1003",
+    "updated_at": "2026-05-07T09:30:00.000Z"
+  },
+  {
+    "id": "Q-2604",
+    "quote_number": "Q-2604",
+    "client": "Airport Corridor Works",
+    "site": "Airport Rd Roadworks",
+    "status": "Sent",
+    "scope": "Road opening, backfill and temporary asphalt patching.",
+    "items": [
+      {
+        "code": "CIV-EXC-020",
+        "description": "CIV-EXC-020 - Open trench excavation to 900mm",
+        "qty": 54,
+        "unit": "m",
+        "rate": 74.4,
+        "total": 4017.6
+      },
+      {
+        "code": "RDW-BFL-010",
+        "description": "RDW-BFL-010 - Backfill, compact and make safe",
+        "qty": 54,
+        "unit": "m",
+        "rate": 67.2,
+        "total": 3628.8
+      },
+      {
+        "code": "RDW-ASP-020",
+        "description": "RDW-ASP-020 - Temporary asphalt reinstatement",
+        "qty": 28,
+        "unit": "m2",
+        "rate": 108,
+        "total": 3024
+      }
+    ],
+    "total": 10670.4,
+    "updated_at": "2026-05-07T09:30:00.000Z"
+  },
+  {
+    "id": "Q-2605",
+    "quote_number": "Q-2605",
+    "client": "Northern Utilities",
+    "site": "North Link Drainage Tie-in",
+    "status": "Draft",
+    "scope": "Preliminary drainage and conduit coordination allowance.",
+    "items": [
+      {
+        "code": "CIV-SET-010",
+        "description": "CIV-SET-010 - Survey set-out and DBYD review",
+        "qty": 1,
+        "unit": "ea",
+        "rate": 342,
+        "total": 342
+      },
+      {
+        "code": "CIV-EXC-020",
+        "description": "CIV-EXC-020 - Open trench excavation to 900mm",
+        "qty": 30,
+        "unit": "m",
+        "rate": 74.4,
+        "total": 2232
+      },
+      {
+        "code": "CIV-CON-063",
+        "description": "CIV-CON-063 - Supply and install 63mm orange conduit",
+        "qty": 48,
+        "unit": "m",
+        "rate": 69.6,
+        "total": 3340.8
+      }
+    ],
+    "total": 5914.8,
+    "updated_at": "2026-05-07T09:30:00.000Z"
+  }
+]

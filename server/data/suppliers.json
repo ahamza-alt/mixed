@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SUP-001",
+    "name": "Reece Civil",
+    "contact": "Civil Desk",
+    "phone": "1300 000 111"
+  },
+  {
+    "id": "SUP-002",
+    "name": "CNW Electrical",
+    "contact": "Trade Counter",
+    "phone": "1300 000 222"
+  },
+  {
+    "id": "SUP-003",
+    "name": "Boral Asphalt",
+    "contact": "Dispatch",
+    "phone": "1300 000 333"
+  },
+  {
+    "id": "SUP-004",
+    "name": "Coates Hire",
+    "contact": "Hire Desk",
+    "phone": "1300 000 444"
+  }
+]

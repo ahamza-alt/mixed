@@ -1,0 +1,44 @@
+[
+  {
+    "id": "J-1001",
+    "job_number": "J-1001",
+    "quote_id": "Q-2601",
+    "main_po_number": "PO-MSA-4491",
+    "client": "Metro Signals Alliance",
+    "site": "Smith St Intersection Upgrade",
+    "status": "Active",
+    "current_phase": "Civil Works",
+    "manager": "AA",
+    "progress": 46,
+    "quote_value": 13546.8,
+    "created_at": "2026-05-01T08:00:00.000Z"
+  },
+  {
+    "id": "J-1002",
+    "job_number": "J-1002",
+    "quote_id": "Q-2602",
+    "main_po_number": "PO-GWP-1187",
+    "client": "Greater West Projects",
+    "site": "Brown Rd Signal Upgrade",
+    "status": "Active",
+    "current_phase": "Electrical / Cable",
+    "manager": "AH",
+    "progress": 32,
+    "quote_value": 9673.2,
+    "created_at": "2026-05-02T08:00:00.000Z"
+  },
+  {
+    "id": "J-1003",
+    "job_number": "J-1003",
+    "quote_id": "Q-2603",
+    "main_po_number": "PO-VRE-9022",
+    "client": "VicRoads Electrical",
+    "site": "Victoria Rd Pit Renewal",
+    "status": "Planned",
+    "current_phase": "Pre Install",
+    "manager": "AA",
+    "progress": 12,
+    "quote_value": 6951.6,
+    "created_at": "2026-05-03T08:00:00.000Z"
+  }
+]
